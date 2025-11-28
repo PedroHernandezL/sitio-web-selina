@@ -48,7 +48,7 @@ export function HeroSection() {
             <div className="flex flex-wrap gap-4 justify-center lg:justify-start text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-primary" />
-                <span>+15 años de experiencia</span>
+                <span>+5 años de experiencia</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-primary" />
@@ -65,7 +65,7 @@ export function HeroSection() {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-tr from-primary/20 to-accent/20 rounded-full blur-3xl" />
               <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-background shadow-2xl">
-                <Image src="/professional-female-doctor-portrait-purple-scrubs-.jpg" alt={doctorInfo.name} fill className="object-cover" priority />
+                <Image src="/selina.png" alt={doctorInfo.name} fill className="object-cover" priority />
               </div>
               <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
                 <div className="w-3 h-3 bg-green-400 rounded-full animate-pulse" />

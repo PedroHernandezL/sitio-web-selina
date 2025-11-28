@@ -35,7 +35,7 @@ export function AdminHeader({ title, description }: AdminHeaderProps) {
           </Button>
 
           <Avatar>
-            <AvatarImage src="/professional-female-doctor-portrait-purple-scrubs-.jpg" alt="Dra. María Valencia" />
+            <AvatarImage src="/selina.png" alt="Dra. María Valencia" />
             <AvatarFallback className="bg-primary text-primary-foreground">MG</AvatarFallback>
           </Avatar>
         </div>

@@ -10,7 +10,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-xl">MG</span>
+                <span className="text-primary-foreground font-bold text-xl">MV</span>
               </div>
               <div>
                 <p className="font-semibold text-lg">{doctorInfo.name}</p>
@@ -57,7 +57,7 @@ export function Footer() {
               </a>
               <div className="flex items-start gap-2 text-background/70">
                 <MapPin className="w-4 h-4 mt-0.5" />
-                <span className="text-sm">CDMX, México</span>
+                <span className="text-sm">Sonora, México</span>
               </div>
             </div>
           </div>

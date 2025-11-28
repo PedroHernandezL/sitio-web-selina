@@ -6,7 +6,7 @@ import { locations, doctorInfo } from "@/lib/mock-data"
 
 export function LocationsSection() {
   const whatsappLink = `https://wa.me/${doctorInfo.whatsapp.replace(/\+/g, "")}?text=Hola,%20me%20gustaría%20agendar%20una%20cita`
-
+  
   return (
     <section id="ubicaciones" className="py-20 bg-secondary/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

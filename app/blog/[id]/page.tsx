@@ -138,7 +138,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="flex flex-col sm:flex-row items-center gap-6">
                 <div className="relative w-24 h-24 rounded-full overflow-hidden flex-shrink-0">
                   <Image
-                    src="/professional-female-doctor-portrait-purple-scrubs-.jpg"
+                    src="/selina.png"
                     alt={doctorInfo.name}
                     fill
                     className="object-cover"

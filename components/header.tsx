@@ -17,7 +17,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center gap-2">
             <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">MG</span>
+              <span className="text-primary-foreground font-bold text-lg">MV</span>
             </div>
             <div className="hidden sm:block">
               <p className="font-semibold text-foreground">{doctorInfo.name}</p>

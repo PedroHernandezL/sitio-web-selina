@@ -3,32 +3,32 @@ export const doctorInfo = {
   specialty: "Medicina General",
   tagline: "Cuidando tu salud con dedicación y profesionalismo",
   description:
-    "Con más de 15 años de experiencia en medicina general, me dedico a brindar atención médica integral y personalizada. Mi compromiso es acompañarte en tu camino hacia una vida más saludable.",
-  whatsapp: "+521234567890",
-  email: "contacto@dramariagonzalez.com",
-  phone: "+52 55 1234 5678",
+    "Con más de 5 años de experiencia en medicina general, me dedico a brindar atención médica integral y personalizada. Mi compromiso es acompañarte en tu camino hacia una vida más saludable.",
+  whatsapp: "+5216441011001",
+  email: "draselinavalencia@gmail.com",
+  phone: "+52 644 1011 001",
 }
 
 export const education = [
   {
-    degree: "Médico Cirujano",
+    degree: "Medicina General",
     institution: "Universidad Nacional Autónoma de México (UNAM)",
-    year: "2005",
+    year: "2019",
   },
   {
-    degree: "Especialidad en Medicina Interna",
+    degree: "Maestría",
     institution: "Instituto Nacional de Ciencias Médicas",
-    year: "2009",
-  },
-  {
-    degree: "Diplomado en Telemedicina",
-    institution: "Universidad de Harvard",
     year: "2020",
   },
   {
-    degree: "Certificación en Medicina Familiar",
-    institution: "Consejo Mexicano de Medicina General",
+    degree: "Diplomado 1",
+    institution: "Universidad",
     year: "2022",
+  },
+  {
+    degree: "Diplomado 2",
+    institution: "Consejo Mexicano de Medicina General",
+    year: "2024",
   },
 ]
 
@@ -68,18 +68,18 @@ export const services = [
 
 export const locations = [
   {
-    name: "Consultorio Polanco",
-    address: "Av. Presidente Masaryk 123, Polanco, CDMX",
-    hours: "Lunes a Viernes: 9:00 - 18:00",
-    phone: "+52 55 1234 5678",
-    mapUrl: "https://maps.google.com",
+    name: "Consultorio Vícam",
+    address: "Calle nainari s/n esquina con ignacio zaragoza, 85510 Vícam, Sonora",
+    hours: "Lunes a Viernes: 4:00 - 19:00, Sábados: Solo citados por la mañana",
+    phone: "+52 644 1011 001",
+    mapUrl: "https://maps.app.goo.gl/dtcEjrobsz1whDxMA",
   },
   {
-    name: "Hospital Ángeles",
-    address: "Av. de las Palmas 745, Lomas de Chapultepec, CDMX",
-    hours: "Sábados: 10:00 - 14:00",
-    phone: "+52 55 8765 4321",
-    mapUrl: "https://maps.google.com",
+    name: "Consultas Cd. Obregón",
+    address: "Calle Nuevo León #111, Centro, Urb. No. 5, 85000 Cdad. Obregón, Sonora",
+    hours: "Lunes a Viernes: 4:00 - 19:00, Sábados: Solo citados por la mañana",
+    phone: "+52 644 1011 001",
+    mapUrl: "https://maps.app.goo.gl/aZgNSqpHyyDgAhHG6",
   },
 ]
 
